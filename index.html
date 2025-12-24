@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>AHMED Quiz</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">AHMED</div>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- Home -->
+<div id="home-page" class="page active">
+  <div class="home-content">
+    <p class="pray-text">صلي على النبي ﷺ</p>
+    <button class="start-btn" onclick="startQuiz()">ابدأ الاختبار</button>
+  </div>
+</div>
+
+<!-- Quiz -->
+<div id="quiz-page" class="page">
+  <main class="card">
+
+    <button id="questionsBtn" onclick="toggleQuestions()">QUESTIONS</button>
+    <div id="questionsList"></div>
+
+    <p id="question"></p>
+
+    <div class="options">
+      <button id="btnTrue" onclick="answer(true)">True</button>
+      <button id="btnFalse" onclick="answer(false)">False</button>
+    </div>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+    <button id="retryBtn" onclick="startQuiz()">Retry</button>
+  </main>
+</div>
+
+<!-- Side Menu -->
+<div id="overlay" onclick="closeMenu()"></div>
+<div id="sideMenu">
+  <a href="https://t.me/ahm3dayman" target="_blank">Channel</a>
+  <a href="https://t.me/XP_BD" target="_blank">Contact Me</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
